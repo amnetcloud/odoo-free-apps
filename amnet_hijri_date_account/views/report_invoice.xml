@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document_hijri" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@name='invoice_date']" position="inside">
+            <div t-if="hijri" class="o_hijri_date small text-muted" t-out="hijri(o.invoice_date, lang)"/>
+        </xpath>
+        <xpath expr="//div[@name='due_date']" position="inside">
+            <div t-if="hijri" class="o_hijri_date small text-muted" t-out="hijri(o.invoice_date_due, lang)"/>
+        </xpath>
+    </template>
+</odoo>
