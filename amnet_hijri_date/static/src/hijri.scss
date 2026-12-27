@@ -1,3 +1,8 @@
+div:has(> .o_hijri_date) {
+    flex-wrap: wrap;
+    row-gap: 0 !important;
+}
+
 .o_list_renderer, .o_kanban_renderer, .o_calendar_renderer {
     .o_hijri_date {
         display: none;
