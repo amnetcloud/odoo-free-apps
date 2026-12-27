@@ -2,7 +2,7 @@
 <templates xml:space="preserve">
     <t t-inherit="web.DateTimeField" t-inherit-mode="extension">
         <xpath expr="//div" position="inside">
-            <span t-if="hijriText" class="o_hijri_date text-muted small text-nowrap" t-out="hijriText"/>
+            <span t-if="this.hijriText" class="o_hijri_date text-muted small text-nowrap" t-out="this.hijriText"/>
         </xpath>
     </t>
 </templates>
