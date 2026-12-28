@@ -1,6 +1,6 @@
 {
     'name': 'Hijri Date on Invoices',
-    'version': '18.0.1.0.2',
+    'version': '18.0.1.0.3',
     'summary': 'Print the Umm al-Qura Hijri invoice date and due date on Odoo invoices',
     'author': 'AMnet',
     'website': 'https://odoo.amnet.cloud',
