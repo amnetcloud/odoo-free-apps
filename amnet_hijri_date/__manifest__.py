@@ -1,6 +1,6 @@
 {
     'name': 'Hijri Date (Umm al-Qura)',
-    'version': '17.0.1.0.2',
+    'version': '17.0.1.0.3',
     'summary': 'Show the Umm al-Qura Hijri date next to every date in Odoo and print it on reports',
     'author': 'AMnet',
     'website': 'https://odoo.amnet.cloud',
