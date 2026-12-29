@@ -1,6 +1,6 @@
 {
     'name': 'Hijri Date on Invoices',
-    'version': '19.0.1.0.3',
+    'version': '19.0.1.0.4',
     'summary': 'Print the Umm al-Qura Hijri invoice date and due date on Odoo invoices',
     'author': 'AMnet',
     'website': 'https://odoo.amnet.cloud',
@@ -8,7 +8,7 @@
     'license': 'LGPL-3',
     'depends': ['amnet_hijri_date', 'account'],
     'data': ['views/report_invoice.xml'],
-    'images': ['static/description/banner.gif', 'static/description/main_screenshot.jpg'],
+    'images': ['static/description/main_screenshot.gif', 'static/description/cover.jpg'],
     'auto_install': True,
     'installable': True,
     'application': False,
